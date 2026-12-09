@@ -1,0 +1,8 @@
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\bin\Debug\idojaras.exe.config
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\bin\Debug\idojaras.exe
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\bin\Debug\idojaras.pdb
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\obj\Debug\idojaras.csproj.AssemblyReference.cache
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\obj\Debug\idojaras.csproj.CoreCompileInputs.cache
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\obj\Debug\idojaras.exe
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\obj\Debug\idojaras.pdb
+Z:\c-sharp_H.T\új anyag\IdojarasMeres\idojaras\idojaras\obj\Debug\idojaras.exe.config
